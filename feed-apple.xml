@@ -13,6 +13,15 @@
       <itunes:email>corretor.santini@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>O Google colocou um cadeado no Gemini — para ele não ajudar a abrir os cadeados da internet</title>
+      <description>O Google DeepMind começou a implantar salvaguardas nos modelos Gemini Carbon e Neon para impedir que a IA ajude a quebrar a criptografia que protege conversas, bancos e atualizações. A Gaia explica o que será bloqueado, o que continua permitido para quem defende sistemas e por que a migração para criptografia pós-quântica virou prazo.</description>
+      <pubDate>Mon, 28 Dec 2026 10:01:49 +0000</pubDate>
+      <guid isPermaLink="false">cbdb4e51-2b7e-4645-986b-d8481dbfb4c2</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1336204049586363/1e5fd9e1-a793-408a-87c6-476ca658f1ca/ep-497c6553-de8a-492e-947e-df2d86791d64.mp3" type="audio/mpeg" length="0"/>
+      <itunes:duration>04:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>O Piauí lançou uma IA brasileira que lê texto e imagem — mas ela ainda não é para você</title>
       <description>O governo do Piauí lançou o Soberano 2, modelo brasileiro multimodal treinado em português para a administração pública, com a promessa de manter dados sensíveis dentro do país. A Gaia explica o que mudou, o que já está em uso, onde estão as ressalvas e por que o acesso ainda não é aberto ao público.</description>
       <pubDate>Sun, 27 Dec 2026 10:01:14 +0000</pubDate>
