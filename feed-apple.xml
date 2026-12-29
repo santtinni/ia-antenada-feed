@@ -13,6 +13,15 @@
       <itunes:email>corretor.santini@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>A Anthropic escondeu um inspetor no Claude — e desligou depois que acharam</title>
+      <description>A Anthropic admitiu que rodou um teste de prevenção a fraude escondido no Claude Desktop, alcançando menos de dez por cento das contas pessoais entre quinze e vinte e sete de dezembro. A Gaia explica o que o módulo Umber Finch coletava, o que os pesquisadores que o descobriram mostraram, por que a empresa admitiu que o código ia além do necessário e o que você deve atualizar.</description>
+      <pubDate>Tue, 29 Dec 2026 10:02:37 +0000</pubDate>
+      <guid isPermaLink="false">c08caa2f-4f7d-4028-87ce-cb59ff12ac3c</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1336204049586363/1e5fd9e1-a793-408a-87c6-476ca658f1ca/ep-1919e0de-3d76-4334-b24f-0d694e0caad5.mp3" type="audio/mpeg" length="0"/>
+      <itunes:duration>04:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>O Google colocou um cadeado no Gemini — para ele não ajudar a abrir os cadeados da internet</title>
       <description>O Google DeepMind começou a implantar salvaguardas nos modelos Gemini Carbon e Neon para impedir que a IA ajude a quebrar a criptografia que protege conversas, bancos e atualizações. A Gaia explica o que será bloqueado, o que continua permitido para quem defende sistemas e por que a migração para criptografia pós-quântica virou prazo.</description>
       <pubDate>Mon, 28 Dec 2026 10:01:49 +0000</pubDate>
