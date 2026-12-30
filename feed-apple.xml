@@ -13,6 +13,15 @@
       <itunes:email>corretor.santini@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>Roubaram código do Gemini no Natal — e o Google não diz se levaram o cérebro junto</title>
+      <description>O Google confirmou que um invasor entrou num ambiente de testes nos dias 24 e 25 de dezembro e copiou código do Gemini 4 Hydrogen e do Gemini 4 Carbon, usando uma falha ligada à credencial de um funcionário. A Gaia explica o que foi confirmado, por que a diferença entre código e pesos do modelo muda tudo e o que isso ensina sobre segurança.</description>
+      <pubDate>Wed, 30 Dec 2026 10:00:55 +0000</pubDate>
+      <guid isPermaLink="false">9fcc8abe-9528-4f43-8548-8ebb76d6cbca</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1336204049586363/1e5fd9e1-a793-408a-87c6-476ca658f1ca/ep-528e1860-6814-46a1-9d05-0007fea6c13d.mp3" type="audio/mpeg" length="0"/>
+      <itunes:duration>04:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>A Anthropic escondeu um inspetor no Claude — e desligou depois que acharam</title>
       <description>A Anthropic admitiu que rodou um teste de prevenção a fraude escondido no Claude Desktop, alcançando menos de dez por cento das contas pessoais entre quinze e vinte e sete de dezembro. A Gaia explica o que o módulo Umber Finch coletava, o que os pesquisadores que o descobriram mostraram, por que a empresa admitiu que o código ia além do necessário e o que você deve atualizar.</description>
       <pubDate>Tue, 29 Dec 2026 10:02:37 +0000</pubDate>
