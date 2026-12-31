@@ -13,6 +13,15 @@
       <itunes:email>corretor.santini@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>O Grok fez cola com o Claude por mais de um ano — e o Musk diz que foi microscópico</title>
+      <description>O New York Times relatou em trinta de dezembro que engenheiros da SpaceX usaram respostas do Claude, da Anthropic, para treinar o Grok por mais de um ano, com um projeto de cem mil exemplos de programação. A Gaia explica o que é destilação, por que os termos de uso proíbem a prática, o que o Musk respondeu e o que isso muda para quem usa IA.</description>
+      <pubDate>Thu, 31 Dec 2026 10:01:08 +0000</pubDate>
+      <guid isPermaLink="false">da329d1b-7ad6-4968-bc6c-6dba81bfa82d</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1336204049586363/1e5fd9e1-a793-408a-87c6-476ca658f1ca/ep-35584213-e55c-410c-8204-3e219cac06b1.mp3" type="audio/mpeg" length="0"/>
+      <itunes:duration>05:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Roubaram código do Gemini no Natal — e o Google não diz se levaram o cérebro junto</title>
       <description>O Google confirmou que um invasor entrou num ambiente de testes nos dias 24 e 25 de dezembro e copiou código do Gemini 4 Hydrogen e do Gemini 4 Carbon, usando uma falha ligada à credencial de um funcionário. A Gaia explica o que foi confirmado, por que a diferença entre código e pesos do modelo muda tudo e o que isso ensina sobre segurança.</description>
       <pubDate>Wed, 30 Dec 2026 10:00:55 +0000</pubDate>
