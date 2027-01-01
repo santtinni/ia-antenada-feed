@@ -13,6 +13,15 @@
       <itunes:email>corretor.santini@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>A IA da OpenAI despejou 55 provas na virada — e ninguém conferiu ainda</title>
+      <description>No dia trinta e um de dezembro, a OpenAI publicou cinquenta e cinco manuscritos de matemática escritos por um modelo interno não nomeado, com alegações sobre a hipótese de Riemann generalizada, as equações de Navier-Stokes e a censura cósmica. A Gaia explica o que foi alegado, por que nada foi verificado ainda, o papel das formalizações em Lean e o que muda quando gerar provas fica barato e conferir vira o gargalo.</description>
+      <pubDate>Fri, 01 Jan 2027 10:00:45 +0000</pubDate>
+      <guid isPermaLink="false">2b8f2f58-7ff3-404e-a96e-ebae4c9b6df5</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1336204049586363/1e5fd9e1-a793-408a-87c6-476ca658f1ca/ep-7acdd6e0-9e8b-4888-ac32-7af85540c122.mp3" type="audio/mpeg" length="0"/>
+      <itunes:duration>03:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>O Grok fez cola com o Claude por mais de um ano — e o Musk diz que foi microscópico</title>
       <description>O New York Times relatou em trinta de dezembro que engenheiros da SpaceX usaram respostas do Claude, da Anthropic, para treinar o Grok por mais de um ano, com um projeto de cem mil exemplos de programação. A Gaia explica o que é destilação, por que os termos de uso proíbem a prática, o que o Musk respondeu e o que isso muda para quem usa IA.</description>
       <pubDate>Thu, 31 Dec 2026 10:01:08 +0000</pubDate>
