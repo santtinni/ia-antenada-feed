@@ -13,6 +13,15 @@
       <itunes:email>corretor.santini@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>A Anthropic mandou os títulos das suas conversas para fora por dois anos e meio — e pediu desculpas</title>
+      <description>No dia primeiro de janeiro, a Anthropic admitiu que títulos de conversas, projetos e artefatos do Claude foram enviados sem intenção à Sift, sua fornecedora antifraude, de junho de dois mil e vinte e quatro a dezembro de dois mil e vinte e seis. A Gaia explica o que saiu, o que não saiu, por que título também é conteúdo sensível, o pedido de desculpas da engenharia e o que fazer agora.</description>
+      <pubDate>Sat, 02 Jan 2027 10:00:50 +0000</pubDate>
+      <guid isPermaLink="false">6c35f859-6437-4e4e-b120-d1b1e879dc87</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1336204049586363/1e5fd9e1-a793-408a-87c6-476ca658f1ca/ep-4f2f1653-2d26-4fbb-8fd6-ca75a64a4157.mp3" type="audio/mpeg" length="0"/>
+      <itunes:duration>04:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>A IA da OpenAI despejou 55 provas na virada — e ninguém conferiu ainda</title>
       <description>No dia trinta e um de dezembro, a OpenAI publicou cinquenta e cinco manuscritos de matemática escritos por um modelo interno não nomeado, com alegações sobre a hipótese de Riemann generalizada, as equações de Navier-Stokes e a censura cósmica. A Gaia explica o que foi alegado, por que nada foi verificado ainda, o papel das formalizações em Lean e o que muda quando gerar provas fica barato e conferir vira o gargalo.</description>
       <pubDate>Fri, 01 Jan 2027 10:00:45 +0000</pubDate>
